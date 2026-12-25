@@ -50,7 +50,7 @@ class CameraCalendarViewModel: ObservableObject {
     }
 
     deinit {
-        print("----- canlendar viewModel deinit")
+        print("----- calendar viewModel deinit")
     }
 
     func jumpToMonth(for direction: Direction) {

@@ -119,7 +119,7 @@ extension MatterViewController : ThingSmartMatterActivatorDelegate{
     }
     
     func matterDeviceDiscoveryed(_ isThingDevice: Bool, deviceType: ThingSmartMatterDeviceType) {
-        print("Discoveryed matter device")
+        print("Discovered matter device")
     }
     
     func matterDevice(_ payload: ThingSmartMatterSetupPayload, activatorFailed error: Error) {
@@ -156,7 +156,7 @@ extension MatterViewController : ThingSmartMatterActivatorDelegate{
     
     func matterSupportComplete(_ gatewayName: String) {
         let text = self.statusView.text
-        self.statusView.text = "\(text ?? "")\nMatter Suppport Complete!"
+        self.statusView.text = "\(text ?? "")\nMatter Support Complete!"
         
         scrollToBottom()
     }
