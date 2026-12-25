@@ -144,7 +144,7 @@ class CameraDoorbellViewController: CameraConnectBaseViewController {
     }
 }
 
-// MARK: - objc methed
+// MARK: - objc method
 extension CameraDoorbellViewController {
     @objc
     private func retryAction() {
